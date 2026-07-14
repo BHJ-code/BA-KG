@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# BA-KG Standalone Pipeline
+# BA-KG Pipeline
 
 End-to-end pipeline for bile-acid knowledge graphs: extract entities and relations from PDFs, merge per-paper JSON files, and optionally load the result into Neo4j.
 
