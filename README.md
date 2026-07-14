@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BA-KG Standalone Pipeline
 
 End-to-end pipeline for bile-acid knowledge graphs: extract entities and relations from PDFs, merge per-paper JSON files, and optionally load the result into Neo4j.
@@ -88,3 +89,7 @@ Merged JSON structure:
 ```
 
 Standard node types: `chemical`, `disease`, `gene`, `location`, `microbiota`, `pathway`, `protein`, `biological_context`.
+=======
+# BA-KG
+bile acid Knowledge Graph
+>>>>>>> 56dd7c6494b6348fce07e1f5c60156e85d43da0f
