@@ -1,0 +1,457 @@
+{
+  "source": "UDCA-27-38573021",
+  "text_length": 36771,
+  "chunks_processed": 8,
+  "chunks_success": 8,
+  "chunks_failed": 0,
+  "entities": [
+    {
+      "name": "FXR",
+      "type": "protein"
+    },
+    {
+      "name": "FXR activity",
+      "type": "phenomenon"
+    },
+    {
+      "name": "ACE2 expression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "expression of ACE2",
+      "type": "phenomenon"
+    },
+    {
+      "name": "UDCA",
+      "type": "chemical"
+    },
+    {
+      "name": "cholestatic diseases",
+      "type": "disease"
+    },
+    {
+      "name": "respiratory tract",
+      "type": "location"
+    },
+    {
+      "name": "Ursodeoxycholic acid",
+      "type": "chemical"
+    },
+    {
+      "name": "ACE2",
+      "type": "protein"
+    },
+    {
+      "name": "viral expressing genes",
+      "type": "phenomenon"
+    },
+    {
+      "name": "SARS-CoV-2 Omicron variant",
+      "type": "disease"
+    },
+    {
+      "name": "SARS-CoV-2 Delta variant infection",
+      "type": "disease"
+    },
+    {
+      "name": "nasal cavities",
+      "type": "location"
+    },
+    {
+      "name": "SARS-CoV-2 Delta variant",
+      "type": "disease"
+    },
+    {
+      "name": "ACE2 production",
+      "type": "phenomenon"
+    },
+    {
+      "name": "inflammatory response",
+      "type": "phenomenon"
+    },
+    {
+      "name": "SARS-CoV-2 infection",
+      "type": "disease"
+    },
+    {
+      "name": "Omicron transmission",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Omicron variant",
+      "type": "disease"
+    },
+    {
+      "name": "mutations in S protein",
+      "type": "phenomenon"
+    },
+    {
+      "name": "FXR antagonists",
+      "type": "chemical"
+    },
+    {
+      "name": "viral load",
+      "type": "phenomenon"
+    },
+    {
+      "name": "SARS-CoV-2",
+      "type": "disease"
+    },
+    {
+      "name": "virus-related gene levels",
+      "type": "phenomenon"
+    },
+    {
+      "name": "FXR signaling",
+      "type": "pathway"
+    },
+    {
+      "name": "viral replication",
+      "type": "phenomenon"
+    },
+    {
+      "name": "lungs",
+      "type": "location"
+    },
+    {
+      "name": "nasal turbinates",
+      "type": "location"
+    },
+    {
+      "name": "lower ACE2 mRNA levels",
+      "type": "phenomenon"
+    },
+    {
+      "name": "decrease in viral mRNA",
+      "type": "phenomenon"
+    },
+    {
+      "name": "angiotensin-converting enzyme 2",
+      "type": "protein"
+    },
+    {
+      "name": "severe acute respiratory syndrome coronavirus 2 Omicron variant",
+      "type": "disease"
+    }
+  ],
+  "relations": [
+    {
+      "head": "UDCA",
+      "tail": "expression of ACE2",
+      "relation": "downregulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "FXR activity",
+      "relation": "suppresses",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR",
+      "tail": "ACE2 expression",
+      "relation": "associated_with",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Ursodeoxycholic acid",
+      "tail": "cholestatic diseases",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "Ursodeoxycholic acid",
+      "tail": "ACE2 expression",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "FXR",
+      "relation": "targets",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "FXR",
+      "tail": "ACE2 expression",
+      "relation": "modulates",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "SARS-CoV-2 Omicron variant",
+      "relation": "protects",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "SARS-CoV-2 Delta variant",
+      "relation": "protects",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "ACE2",
+      "tail": "SARS-CoV-2 Delta variant infection",
+      "relation": "associated_with",
+      "head_type": "protein",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "viral expressing genes",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "nasal cavities",
+      "tail": "ACE2 expression",
+      "relation": "located_in",
+      "head_type": "location",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "respiratory tract",
+      "tail": "viral expressing genes",
+      "relation": "located_in",
+      "head_type": "location",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "Omicron transmission",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "inflammatory response",
+      "relation": "reduces",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "viral load",
+      "relation": "reduces",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "ACE2 expression",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "virus-related gene levels",
+      "relation": "lowers",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "SARS-CoV-2 infection",
+      "relation": "protects",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "FXR",
+      "tail": "ACE2 production",
+      "relation": "regulates",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR antagonists",
+      "tail": "ACE2 expression",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "FXR",
+      "relation": "antagonizes",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "ACE2",
+      "tail": "SARS-CoV-2",
+      "relation": "targets",
+      "head_type": "protein",
+      "tail_type": "disease"
+    },
+    {
+      "head": "SARS-CoV-2",
+      "tail": "respiratory tract",
+      "relation": "replicates_in",
+      "head_type": "disease",
+      "tail_type": "location"
+    },
+    {
+      "head": "Omicron variant",
+      "tail": "mutations in S protein",
+      "relation": "carries",
+      "head_type": "disease",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "ACE2 expression",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "viral replication",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "ACE2 expression",
+      "relation": "downregulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR signaling",
+      "tail": "ACE2 expression",
+      "relation": "reduces",
+      "head_type": "pathway",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "FXR signaling",
+      "relation": "reduces",
+      "head_type": "chemical",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "ACE2",
+      "tail": "SARS-CoV-2 infection",
+      "relation": "associated_with",
+      "head_type": "protein",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "SARS-CoV-2 infection",
+      "relation": "prevents",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "Omicron variant",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "SARS-CoV-2 infection",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "ACE2",
+      "tail": "lungs",
+      "relation": "located_in",
+      "head_type": "protein",
+      "tail_type": "location"
+    },
+    {
+      "head": "ACE2",
+      "tail": "nasal turbinates",
+      "relation": "located_in",
+      "head_type": "protein",
+      "tail_type": "location"
+    },
+    {
+      "head": "UDCA",
+      "tail": "Omicron variant",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "decrease in viral mRNA",
+      "relation": "causes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "lower ACE2 mRNA levels",
+      "relation": "causes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Ursodeoxycholic acid",
+      "tail": "angiotensin-converting enzyme 2",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "Ursodeoxycholic acid",
+      "tail": "severe acute respiratory syndrome coronavirus 2 Omicron variant",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    }
+  ],
+  "statistics": {
+    "total_entities": 32,
+    "total_relations": 41,
+    "entity_types": {
+      "protein": 3,
+      "phenomenon": 13,
+      "chemical": 3,
+      "disease": 8,
+      "location": 4,
+      "pathway": 1
+    },
+    "relation_types": {
+      "downregulates": 2,
+      "suppresses": 1,
+      "associated_with": 3,
+      "treats": 4,
+      "inhibits": 8,
+      "targets": 2,
+      "modulates": 2,
+      "protects": 3,
+      "located_in": 4,
+      "reduces": 4,
+      "lowers": 1,
+      "regulates": 1,
+      "antagonizes": 1,
+      "replicates_in": 1,
+      "carries": 1,
+      "prevents": 1,
+      "causes": 2
+    }
+  }
+}

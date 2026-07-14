@@ -1,0 +1,1344 @@
+{
+  "source": "UDCA-28-40617906",
+  "text_length": 63709,
+  "chunks_processed": 14,
+  "chunks_success": 14,
+  "chunks_failed": 0,
+  "entities": [
+    {
+      "name": "ceramide synthase 2 expression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "extracellular matrix degradation",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Aortic aneurysm and dissection development",
+      "type": "disease"
+    },
+    {
+      "name": "knockdown of intestinal FXR",
+      "type": "phenomenon"
+    },
+    {
+      "name": "incidence of AAD",
+      "type": "phenomenon"
+    },
+    {
+      "name": "extracellular matrix metalloproteinases release",
+      "type": "phenomenon"
+    },
+    {
+      "name": "macrophage infiltration",
+      "type": "phenomenon"
+    },
+    {
+      "name": "intestinal Farnesoid X receptor activation",
+      "type": "phenomenon"
+    },
+    {
+      "name": "ceramide synthase 2",
+      "type": "protein"
+    },
+    {
+      "name": "Farnesoid X receptor",
+      "type": "protein"
+    },
+    {
+      "name": "C20 ceramide",
+      "type": "chemical"
+    },
+    {
+      "name": "de novo synthesis of ceramides",
+      "type": "pathway"
+    },
+    {
+      "name": "Ursodeoxycholic acid",
+      "type": "chemical"
+    },
+    {
+      "name": "ceramide",
+      "type": "chemical"
+    },
+    {
+      "name": "Aortic aneurysm and dissection",
+      "type": "disease"
+    },
+    {
+      "name": "FXR activation",
+      "type": "phenomenon"
+    },
+    {
+      "name": "FXR",
+      "type": "protein"
+    },
+    {
+      "name": "Cers2 promoter",
+      "type": "location"
+    },
+    {
+      "name": "ceramide synthesis",
+      "type": "pathway"
+    },
+    {
+      "name": "insulin resistance",
+      "type": "disease"
+    },
+    {
+      "name": "AAD",
+      "type": "disease"
+    },
+    {
+      "name": "Cers2",
+      "type": "protein"
+    },
+    {
+      "name": "intestinal-derived ceramides",
+      "type": "chemical"
+    },
+    {
+      "name": "atherosclerosis",
+      "type": "disease"
+    },
+    {
+      "name": "Cers2 expression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "FGF19 secretion",
+      "type": "phenomenon"
+    },
+    {
+      "name": "NAFLD",
+      "type": "disease"
+    },
+    {
+      "name": "intestinal FXR",
+      "type": "protein"
+    },
+    {
+      "name": "UDCA",
+      "type": "chemical"
+    },
+    {
+      "name": "obesity",
+      "type": "disease"
+    },
+    {
+      "name": "Smpd3",
+      "type": "protein"
+    },
+    {
+      "name": "metabolic disorders",
+      "type": "disease"
+    },
+    {
+      "name": "MMP9 expression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "ceramide metabolism",
+      "type": "phenomenon"
+    },
+    {
+      "name": "cis-regulator of Cers2",
+      "type": "phenomenon"
+    },
+    {
+      "name": "ceramide biosynthesis",
+      "type": "phenomenon"
+    },
+    {
+      "name": "MMP2 expression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "AAD progression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "MMP9",
+      "type": "protein"
+    },
+    {
+      "name": "circulating ceramide levels",
+      "type": "phenomenon"
+    },
+    {
+      "name": "ceramide synthesis inhibition",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Ceramide Synthase 2",
+      "type": "protein"
+    },
+    {
+      "name": "onset and progression of chronic metabolic diseases",
+      "type": "phenomenon"
+    },
+    {
+      "name": "MMP2",
+      "type": "protein"
+    },
+    {
+      "name": "de novo synthesis of C20 ceramides",
+      "type": "phenomenon"
+    },
+    {
+      "name": "redox-sensitive pathways",
+      "type": "pathway"
+    },
+    {
+      "name": "TNF-α",
+      "type": "chemical"
+    },
+    {
+      "name": "MMP production",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Reactive oxygen species",
+      "type": "chemical"
+    },
+    {
+      "name": "ceramide-induced MMP expression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "ion channel activity",
+      "type": "phenomenon"
+    },
+    {
+      "name": "activity of transcription factors",
+      "type": "phenomenon"
+    },
+    {
+      "name": "expression of pro-inflammatory genes",
+      "type": "phenomenon"
+    },
+    {
+      "name": "NF-κB",
+      "type": "protein"
+    },
+    {
+      "name": "mitogen-activated protein kinase pathway",
+      "type": "pathway"
+    },
+    {
+      "name": "AP-1",
+      "type": "protein"
+    },
+    {
+      "name": "MMP genes",
+      "type": "gene"
+    },
+    {
+      "name": "apoptosis",
+      "type": "phenomenon"
+    },
+    {
+      "name": "IL-6",
+      "type": "chemical"
+    },
+    {
+      "name": "release of MMP2 and MMP9 from bone marrow-derived macrophages",
+      "type": "phenomenon"
+    },
+    {
+      "name": "serum MMP2 and MMP9 levels",
+      "type": "phenomenon"
+    },
+    {
+      "name": "inflammatory-related gene expression",
+      "type": "phenomenon"
+    },
+    {
+      "name": "release of intestinal-derived C20 ceramide",
+      "type": "phenomenon"
+    },
+    {
+      "name": "vascular lesions",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Myriocin",
+      "type": "chemical"
+    },
+    {
+      "name": "inflammatory transformation in BMDM",
+      "type": "phenomenon"
+    },
+    {
+      "name": "inflammatory cytokines, MMP2, and MMP9 expression in the aorta",
+      "type": "phenomenon"
+    },
+    {
+      "name": "intestinal-derived ceramide levels",
+      "type": "phenomenon"
+    },
+    {
+      "name": "AAD incidence",
+      "type": "disease"
+    },
+    {
+      "name": "protective effect of UDCA",
+      "type": "phenomenon"
+    },
+    {
+      "name": "cardiac dysfunction",
+      "type": "disease"
+    },
+    {
+      "name": "calcium handling",
+      "type": "phenomenon"
+    },
+    {
+      "name": "GW4064",
+      "type": "chemical"
+    },
+    {
+      "name": "VSMC",
+      "type": "location"
+    },
+    {
+      "name": "COL1 and FN1",
+      "type": "protein"
+    },
+    {
+      "name": "MMP2 and MMP9 release",
+      "type": "phenomenon"
+    },
+    {
+      "name": "increased ceramide synthesis",
+      "type": "phenomenon"
+    },
+    {
+      "name": "MMP-mediated ECM degradation",
+      "type": "phenomenon"
+    },
+    {
+      "name": "fibroblast",
+      "type": "location"
+    },
+    {
+      "name": "MMP2 and MMP9",
+      "type": "protein"
+    },
+    {
+      "name": "macrophages",
+      "type": "location"
+    },
+    {
+      "name": "ileum",
+      "type": "location"
+    },
+    {
+      "name": "AngII",
+      "type": "chemical"
+    },
+    {
+      "name": "myriocin",
+      "type": "chemical"
+    },
+    {
+      "name": "progression of AAD",
+      "type": "phenomenon"
+    },
+    {
+      "name": "inflammatory transformation",
+      "type": "phenomenon"
+    },
+    {
+      "name": "FXR-targeted therapies",
+      "type": "phenomenon"
+    },
+    {
+      "name": "occurrence and development of AAD",
+      "type": "phenomenon"
+    },
+    {
+      "name": "FXR knockout",
+      "type": "phenomenon"
+    },
+    {
+      "name": "ceramide-induced MMP upregulation",
+      "type": "phenomenon"
+    },
+    {
+      "name": "BAPN",
+      "type": "chemical"
+    },
+    {
+      "name": "ceramides",
+      "type": "chemical"
+    },
+    {
+      "name": "FXR inhibitors",
+      "type": "chemical"
+    },
+    {
+      "name": "protective effect of FXR knockout",
+      "type": "phenomenon"
+    },
+    {
+      "name": "aortic diseases",
+      "type": "disease"
+    },
+    {
+      "name": "liver diseases",
+      "type": "disease"
+    },
+    {
+      "name": "Angiotensin II",
+      "type": "chemical"
+    },
+    {
+      "name": "Primary enterocytes",
+      "type": "location"
+    },
+    {
+      "name": "subventricular layer of Transwell",
+      "type": "location"
+    },
+    {
+      "name": "bile acid metabolism",
+      "type": "phenomenon"
+    },
+    {
+      "name": "LPS",
+      "type": "chemical"
+    },
+    {
+      "name": "disruption of the medial layer",
+      "type": "phenomenon"
+    },
+    {
+      "name": "vascular smooth muscle cell",
+      "type": "location"
+    },
+    {
+      "name": "tear in the intimal layer",
+      "type": "phenomenon"
+    },
+    {
+      "name": "endothelial cell",
+      "type": "location"
+    },
+    {
+      "name": "BMDM",
+      "type": "location"
+    },
+    {
+      "name": "hemorrhagic clots",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Hepatic Gluconeogenesis",
+      "type": "phenomenon"
+    },
+    {
+      "name": "BSEP signaling pathway",
+      "type": "pathway"
+    },
+    {
+      "name": "Plasma membrane sphingomyelin hydrolysis",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Ursodeoxycholic Acid",
+      "type": "chemical"
+    },
+    {
+      "name": "sphingosine-1-phosphate",
+      "type": "chemical"
+    },
+    {
+      "name": "bile acid excretion",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Ceramide",
+      "type": "chemical"
+    },
+    {
+      "name": "Thoracic Aortic Dissection",
+      "type": "disease"
+    },
+    {
+      "name": "Dan-shen Yin",
+      "type": "chemical"
+    },
+    {
+      "name": "Parkinson’s Disease",
+      "type": "disease"
+    },
+    {
+      "name": "Sphingomyelin",
+      "type": "chemical"
+    },
+    {
+      "name": "hippocampal neuron excitability",
+      "type": "phenomenon"
+    },
+    {
+      "name": "Bile acid",
+      "type": "chemical"
+    }
+  ],
+  "relations": [
+    {
+      "head": "Ursodeoxycholic acid",
+      "tail": "Aortic aneurysm and dissection",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "Ursodeoxycholic acid",
+      "tail": "intestinal Farnesoid X receptor activation",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Farnesoid X receptor",
+      "tail": "ceramide synthase 2 expression",
+      "relation": "promotes",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "ceramide synthase 2",
+      "tail": "de novo synthesis of ceramides",
+      "relation": "involve_pathway",
+      "head_type": "protein",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "extracellular matrix metalloproteinases release",
+      "relation": "promotes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "extracellular matrix metalloproteinases release",
+      "tail": "extracellular matrix degradation",
+      "relation": "causes",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "extracellular matrix degradation",
+      "tail": "Aortic aneurysm and dissection development",
+      "relation": "contributes_to",
+      "head_type": "phenomenon",
+      "tail_type": "disease"
+    },
+    {
+      "head": "knockdown of intestinal FXR",
+      "tail": "incidence of AAD",
+      "relation": "reduces",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "knockdown of intestinal FXR",
+      "tail": "macrophage infiltration",
+      "relation": "reduces",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "knockdown of intestinal FXR",
+      "tail": "extracellular matrix degradation",
+      "relation": "improves",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Farnesoid X receptor",
+      "tail": "Aortic aneurysm and dissection",
+      "relation": "associated_with",
+      "head_type": "protein",
+      "tail_type": "disease"
+    },
+    {
+      "head": "ceramide",
+      "tail": "Aortic aneurysm and dissection",
+      "relation": "associated_with",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "FGF19 secretion",
+      "relation": "promotes",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR activation",
+      "tail": "Smpd3",
+      "relation": "upregulates",
+      "head_type": "phenomenon",
+      "tail_type": "protein"
+    },
+    {
+      "head": "Smpd3",
+      "tail": "ceramide synthesis",
+      "relation": "involved_in",
+      "head_type": "protein",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "FXR activation",
+      "tail": "AAD",
+      "relation": "contributes_to",
+      "head_type": "phenomenon",
+      "tail_type": "disease"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "AAD",
+      "relation": "promotes",
+      "head_type": "protein",
+      "tail_type": "disease"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "AAD",
+      "relation": "associated_with",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "FXR",
+      "tail": "Cers2",
+      "relation": "upregulates",
+      "head_type": "protein",
+      "tail_type": "protein"
+    },
+    {
+      "head": "Cers2",
+      "tail": "ceramide synthesis",
+      "relation": "involved_in",
+      "head_type": "protein",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "UDCA",
+      "tail": "Cers2 expression",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR",
+      "tail": "Cers2 promoter",
+      "relation": "binds_to",
+      "head_type": "protein",
+      "tail_type": "location"
+    },
+    {
+      "head": "FXR",
+      "tail": "Cers2 expression",
+      "relation": "promotes",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "intestinal-derived ceramides",
+      "tail": "NAFLD",
+      "relation": "contributes_to",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "intestinal-derived ceramides",
+      "tail": "obesity",
+      "relation": "contributes_to",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "intestinal-derived ceramides",
+      "tail": "insulin resistance",
+      "relation": "contributes_to",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "intestinal-derived ceramides",
+      "tail": "atherosclerosis",
+      "relation": "contributes_to",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "intestinal FXR",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "ceramide biosynthesis",
+      "relation": "promotes",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "Ceramide Synthase 2",
+      "relation": "upregulates",
+      "head_type": "protein",
+      "tail_type": "protein"
+    },
+    {
+      "head": "Ceramide Synthase 2",
+      "tail": "de novo synthesis of C20 ceramides",
+      "relation": "promotes",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "AAD progression",
+      "relation": "associated_with",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "AAD",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "circulating ceramide levels",
+      "relation": "reduces",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "ceramide metabolism",
+      "relation": "modulates",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "ceramide synthesis inhibition",
+      "tail": "onset and progression of chronic metabolic diseases",
+      "relation": "delays",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR",
+      "tail": "metabolic disorders",
+      "relation": "associated_with",
+      "head_type": "protein",
+      "tail_type": "disease"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "MMP2",
+      "relation": "upregulates",
+      "head_type": "protein",
+      "tail_type": "protein"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "MMP9",
+      "relation": "upregulates",
+      "head_type": "protein",
+      "tail_type": "protein"
+    },
+    {
+      "head": "UDCA",
+      "tail": "MMP2 expression",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "MMP9 expression",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "macrophage infiltration",
+      "relation": "reduces",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "cis-regulator of Cers2",
+      "relation": "acts_as",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "apoptosis",
+      "relation": "induces",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "ion channel activity",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "TNF-α",
+      "tail": "MMP production",
+      "relation": "induces",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "TNF-α",
+      "tail": "mitogen-activated protein kinase pathway",
+      "relation": "activates",
+      "head_type": "chemical",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "IL-6",
+      "tail": "expression of pro-inflammatory genes",
+      "relation": "upregulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Reactive oxygen species",
+      "tail": "redox-sensitive pathways",
+      "relation": "activates",
+      "head_type": "chemical",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "Reactive oxygen species",
+      "tail": "activity of transcription factors",
+      "relation": "enhances",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "NF-κB",
+      "tail": "MMP genes",
+      "relation": "regulates",
+      "head_type": "protein",
+      "tail_type": "gene"
+    },
+    {
+      "head": "AP-1",
+      "tail": "MMP genes",
+      "relation": "regulates",
+      "head_type": "protein",
+      "tail_type": "gene"
+    },
+    {
+      "head": "FXR",
+      "tail": "ceramide-induced MMP expression",
+      "relation": "regulates",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "Cers2 expression",
+      "relation": "promotes",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Cers2 expression",
+      "tail": "intestinal-derived ceramide levels",
+      "relation": "increases",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "UDCA",
+      "tail": "release of intestinal-derived C20 ceramide",
+      "relation": "reduces",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "protective effect of UDCA",
+      "relation": "abolishes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "serum MMP2 and MMP9 levels",
+      "relation": "increases",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "vascular lesions",
+      "relation": "worsens",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "inflammatory cytokines, MMP2, and MMP9 expression in the aorta",
+      "relation": "increases",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "release of MMP2 and MMP9 from bone marrow-derived macrophages",
+      "relation": "stimulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Myriocin",
+      "tail": "ceramide synthesis",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "Myriocin",
+      "tail": "AAD incidence",
+      "relation": "reduces",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "inflammatory transformation in BMDM",
+      "relation": "triggers",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "inflammatory-related gene expression",
+      "relation": "elevates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "MMP2 and MMP9 release",
+      "relation": "promotes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "MMP2 and MMP9",
+      "tail": "COL1 and FN1",
+      "relation": "degrades",
+      "head_type": "protein",
+      "tail_type": "protein"
+    },
+    {
+      "head": "MMP-mediated ECM degradation",
+      "tail": "AAD",
+      "relation": "associated_with",
+      "head_type": "phenomenon",
+      "tail_type": "disease"
+    },
+    {
+      "head": "macrophages",
+      "tail": "MMP2 and MMP9",
+      "relation": "releases",
+      "head_type": "location",
+      "tail_type": "protein"
+    },
+    {
+      "head": "VSMC",
+      "tail": "MMP2 and MMP9",
+      "relation": "releases",
+      "head_type": "location",
+      "tail_type": "protein"
+    },
+    {
+      "head": "fibroblast",
+      "tail": "MMP2 and MMP9",
+      "relation": "releases",
+      "head_type": "location",
+      "tail_type": "protein"
+    },
+    {
+      "head": "intestinal FXR",
+      "tail": "Cers2 expression",
+      "relation": "regulates",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR activation",
+      "tail": "Cers2 expression",
+      "relation": "promotes",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR activation",
+      "tail": "increased ceramide synthesis",
+      "relation": "leads_to",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "calcium handling",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "ceramide",
+      "tail": "cardiac dysfunction",
+      "relation": "associated_with",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "GW4064",
+      "tail": "FXR",
+      "relation": "activates",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "FXR",
+      "tail": "Cers2",
+      "relation": "targets",
+      "head_type": "protein",
+      "tail_type": "gene"
+    },
+    {
+      "head": "AngII",
+      "tail": "AAD",
+      "relation": "induces",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "FXR",
+      "tail": "ileum",
+      "relation": "targets",
+      "head_type": "protein",
+      "tail_type": "location"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "inflammatory transformation",
+      "relation": "promotes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "myriocin",
+      "tail": "progression of AAD",
+      "relation": "inhibits",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "GW4064",
+      "tail": "MMP2",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "GW4064",
+      "tail": "MMP9",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "FXR",
+      "tail": "ceramide-induced MMP upregulation",
+      "relation": "targets",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR inhibitors",
+      "tail": "aortic diseases",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "UDCA",
+      "tail": "liver diseases",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "protective effect of FXR knockout",
+      "relation": "eliminates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "FXR knockout",
+      "tail": "occurrence and development of AAD",
+      "relation": "reduces",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "ceramides",
+      "tail": "aortic diseases",
+      "relation": "associated_with",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "FXR-targeted therapies",
+      "tail": "AAD",
+      "relation": "treats",
+      "head_type": "phenomenon",
+      "tail_type": "disease"
+    },
+    {
+      "head": "BAPN",
+      "tail": "AAD",
+      "relation": "causes",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "Angiotensin II",
+      "tail": "AAD",
+      "relation": "causes",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "GW4064",
+      "tail": "FXR",
+      "relation": "targets",
+      "head_type": "chemical",
+      "tail_type": "protein"
+    },
+    {
+      "head": "FXR",
+      "tail": "bile acid metabolism",
+      "relation": "associated_with",
+      "head_type": "protein",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Primary enterocytes",
+      "tail": "subventricular layer of Transwell",
+      "relation": "located_in",
+      "head_type": "location",
+      "tail_type": "location"
+    },
+    {
+      "head": "Cers2",
+      "tail": "ceramide metabolism",
+      "relation": "involved_in",
+      "head_type": "gene",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "macrophages",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "location"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "vascular smooth muscle cell",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "location"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "fibroblast",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "location"
+    },
+    {
+      "head": "C20 ceramide",
+      "tail": "endothelial cell",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "location"
+    },
+    {
+      "head": "AAD",
+      "tail": "hemorrhagic clots",
+      "relation": "associated_with",
+      "head_type": "disease",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "AAD",
+      "tail": "tear in the intimal layer",
+      "relation": "associated_with",
+      "head_type": "disease",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "AAD",
+      "tail": "disruption of the medial layer",
+      "relation": "associated_with",
+      "head_type": "disease",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "LPS",
+      "tail": "BMDM",
+      "relation": "stimulates",
+      "head_type": "chemical",
+      "tail_type": "location"
+    },
+    {
+      "head": "Bile acid",
+      "tail": "Hepatic Gluconeogenesis",
+      "relation": "modulates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Dan-shen Yin",
+      "tail": "bile acid metabolism",
+      "relation": "promotes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Dan-shen Yin",
+      "tail": "bile acid excretion",
+      "relation": "promotes",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Dan-shen Yin",
+      "tail": "atherosclerosis",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "FXR",
+      "tail": "BSEP signaling pathway",
+      "relation": "targets",
+      "head_type": "protein",
+      "tail_type": "pathway"
+    },
+    {
+      "head": "Ceramide",
+      "tail": "Thoracic Aortic Dissection",
+      "relation": "associated_with",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    },
+    {
+      "head": "Sphingomyelin",
+      "tail": "ceramide",
+      "relation": "converts_to",
+      "head_type": "chemical",
+      "tail_type": "chemical"
+    },
+    {
+      "head": "Plasma membrane sphingomyelin hydrolysis",
+      "tail": "hippocampal neuron excitability",
+      "relation": "increases",
+      "head_type": "phenomenon",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "sphingosine-1-phosphate",
+      "tail": "hippocampal neuron excitability",
+      "relation": "mediates",
+      "head_type": "chemical",
+      "tail_type": "phenomenon"
+    },
+    {
+      "head": "Ursodeoxycholic Acid",
+      "tail": "Parkinson’s Disease",
+      "relation": "treats",
+      "head_type": "chemical",
+      "tail_type": "disease"
+    }
+  ],
+  "statistics": {
+    "total_entities": 120,
+    "total_relations": 115,
+    "entity_types": {
+      "phenomenon": 54,
+      "disease": 14,
+      "protein": 13,
+      "chemical": 23,
+      "pathway": 5,
+      "location": 10,
+      "gene": 1
+    },
+    "relation_types": {
+      "treats": 7,
+      "inhibits": 7,
+      "promotes": 13,
+      "involve_pathway": 1,
+      "causes": 3,
+      "contributes_to": 6,
+      "reduces": 7,
+      "improves": 1,
+      "associated_with": 13,
+      "upregulates": 6,
+      "involved_in": 3,
+      "binds_to": 1,
+      "modulates": 10,
+      "delays": 1,
+      "acts_as": 1,
+      "induces": 3,
+      "activates": 3,
+      "enhances": 1,
+      "regulates": 4,
+      "increases": 4,
+      "abolishes": 1,
+      "worsens": 1,
+      "stimulates": 2,
+      "triggers": 1,
+      "elevates": 1,
+      "degrades": 1,
+      "releases": 3,
+      "leads_to": 1,
+      "targets": 5,
+      "eliminates": 1,
+      "located_in": 1,
+      "converts_to": 1,
+      "mediates": 1
+    }
+  }
+}
